@@ -1,0 +1,16 @@
+{
+  "name": "ironflow-example-whale-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx whale-tracker.ts"
+  },
+  "dependencies": {
+    "@ironflowsh/sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
